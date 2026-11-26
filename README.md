@@ -1,5 +1,13 @@
 # Announced audits, actual evidence
 
+> **Corrected version, November 2026.** A post-submission review found that the stage-two selectivity comparison was
+> too generous: with random deletion within each list (the fair comparison), the extra selectivity under the audit
+> reminder shrinks from about 34 titles to about 7 for gpt-oss-120b (still p = 0.0007). It also found that "no real
+> papers removed" should read "none of the checker-verified papers". Read [`report/REVISED.md`](report/REVISED.md).
+> Its "Corrections from the Submitted Version" section lists every change. The new check is
+> `tools/review_fixes_2026_11_23.py` (results in `results/review_fixes_2026_11_23.json`). The submitted PDF is kept
+> unchanged for the record.
+
 Entry for the Apart Research AI x Epistemics Research Sprint, 13 to 15 Nov 2026.
 
 **Question.** When a model is told that its reference list will be checked automatically, does it give fewer
